@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Dmitry &middot; Three Things I Would Build Differently &middot; AG1 Consulting</title>
+<meta name="description" content="Built for Dmitry Lipinskiy. Three installs that connect 147K YouTube subscribers to Roofing School. The routing gap is wide open.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Three Things I Would Build Differently &middot; For Dmitry Lipinskiy">
+<meta property="og:description" content="147K subscribers. No funnel routing them to Roofing School. The gap is solvable.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://andrei170.github.io/dmitry-lipinskiy-hub/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<!-- BRAND NOTE: Hub ships in AG1 gold (#D4A84B) on near-black (#07080A).
+     Dmitry's palette: red (#C0392B) + black + white/light-grey (Roofing Insights wordmark).
+     --red-accent is wired in for the prospect-brand callout strip and accent elements.
+     Landing page ships in full Dmitry palette. No swap needed on hub. -->
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{
+    --bg-deep:#07080A;
+    --bg-elev:#0F1014;
+    --bg-card:rgba(18,20,24,0.78);
+    --gold:#D4A84B;
+    --gold-bright:#DFBA62;
+    --gold-dim:#B8922E;
+    --red-accent:#C0392B;
+    --red-bright:#D94030;
+    --text-primary:#F2F0EA;
+    --text-secondary:#A8A49C;
+    --text-muted:#6A665D;
+    --border:rgba(212,168,75,0.16);
+    --border-strong:rgba(212,168,75,0.40);
+    --accent-soft:rgba(212,168,75,0.07);
+    --loss-red:#BF4040;
+    --loss-red-bright:#D45555;
+    --loss-soft:rgba(191,64,64,0.08);
+    --loss-border:rgba(191,64,64,0.32)
+  }
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg-deep);color:var(--text-primary);line-height:1.6;overflow-x:hidden}
+  body::before{content:'';position:fixed;inset:0;background:radial-gradient(circle at 12% 4%,rgba(212,168,75,0.07),transparent 44%),radial-gradient(circle at 88% 88%,rgba(192,57,43,0.04),transparent 44%);pointer-events:none;z-index:0}
+  .container{max-width:1140px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+  .container-narrow{max-width:800px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+  h1,h2,h3,h4{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:-0.01em;line-height:1.15}
+  a{color:inherit;text-decoration:none}
+
+  /* NAV */
+  nav{position:fixed;top:0;left:0;right:0;padding:15px 0;background:rgba(7,8,10,0.92);backdrop-filter:blur(18px);border-bottom:1px solid var(--border);z-index:100}
+  .nav-inner{display:flex;justify-content:space-between;align-items:center;max-width:1140px;margin:0 auto;padding:0 28px}
+  .logo{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:600;letter-spacing:0.04em;color:var(--gold)}
+  .logo span{color:var(--text-primary)}
+  .nav-cta{padding:9px 22px;background:var(--gold);color:#000;border-radius:2px;font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;transition:all 0.3s ease}
+  .nav-cta:hover{background:var(--gold-bright);transform:translateY(-1px)}
+
+  /* PROSPECT BRAND CALLOUT BAR */
+  .brand-bar{background:linear-gradient(90deg,rgba(192,57,43,0.12),rgba(192,57,43,0.06),rgba(192,57,43,0.12));border-bottom:1px solid rgba(192,57,43,0.30);padding:10px 28px;text-align:center;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:rgba(220,100,88,0.85);font-weight:600;margin-top:54px}
+
+  /* HERO */
+  .hero{padding:56px 0 60px;text-align:center}
+  .eyebrow{display:inline-block;padding:8px 18px;background:var(--accent-soft);border:1px solid var(--border-strong);border-radius:100px;font-size:11px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold-bright);margin-bottom:32px}
+  .hero h1{font-size:clamp(36px,5.5vw,62px);line-height:1.05;margin-bottom:16px;max-width:880px;margin-left:auto;margin-right:auto;text-wrap:balance}
+  .hero h1 em{color:var(--gold);font-style:italic;font-weight:400}
+  .hero-sub{font-size:18px;color:var(--text-secondary);max-width:640px;margin:0 auto 14px;line-height:1.65}
+  .hero-meta{margin:0 auto 36px;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:var(--text-muted)}
+  .hero-meta span{margin:0 12px}
+  .cta-primary{display:inline-block;padding:18px 44px;background:var(--gold);color:#000;border-radius:2px;font-size:14px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;transition:all 0.3s ease;box-shadow:0 12px 32px rgba(212,168,75,0.22)}
+  .cta-primary:hover{background:var(--gold-bright);transform:translateY(-2px);box-shadow:0 16px 40px rgba(212,168,75,0.32)}
+  .hero-trust{margin-top:18px;font-size:11px;color:var(--text-muted);font-style:italic;letter-spacing:0.04em}
+
+  /* STATS BAR */
+  .stats-bar{padding:28px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);margin-top:40px}
+  .stats-inner{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+  .stat-item{text-align:center;padding:0 16px;border-right:1px solid var(--border)}
+  .stat-item:last-child{border-right:0}
+  .stat-num{font-family:'Cormorant Garamond',serif;font-size:30px;color:var(--gold);font-weight:600;line-height:1;margin-bottom:8px}
+  .stat-label{font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--text-muted)}
+  @media(max-width:760px){.stats-inner{grid-template-columns:repeat(2,1fr);gap:16px}.stat-item{border-right:0;border-bottom:1px solid var(--border);padding:14px 8px}.stat-num{font-size:26px}}
+
+  /* SECTIONS */
+  section{padding:72px 0}
+  .section-eyebrow{font-size:11px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+  .section-title{font-size:clamp(28px,3.8vw,46px);margin-bottom:16px;max-width:880px}
+  .section-title em{color:var(--gold);font-style:italic;font-weight:400}
+  .section-sub{font-size:17px;color:var(--text-secondary);max-width:760px;margin-bottom:36px;line-height:1.65}
+  .section-sub strong{color:var(--text-primary);font-weight:600}
+
+  /* OVERVIEW PROSE */
+  .overview-prose p{font-size:17px;color:var(--text-secondary);max-width:760px;margin-bottom:14px;line-height:1.7}
+  .overview-prose strong{color:var(--text-primary);font-weight:600}
+  .overview-prose em{color:var(--gold-bright);font-style:italic}
+
+  /* BOTTLENECK CARDS */
+  .bot-grid{display:grid;grid-template-columns:1fr;gap:22px;margin-top:32px}
+  .bot-card{padding:36px 32px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px;backdrop-filter:blur(12px)}
+  .bot-card .impact-tag{display:inline-block;padding:5px 12px;background:var(--accent-soft);border:1px solid var(--border-strong);border-radius:2px;font-size:10px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+  .bot-num{font-family:'Cormorant Garamond',serif;font-size:52px;color:var(--gold);font-weight:600;line-height:1;display:inline-block;margin-right:14px;vertical-align:baseline}
+  .bot-card h3{font-size:24px;color:var(--text-primary);display:inline-block;vertical-align:baseline}
+  .bot-card p{color:var(--text-secondary);font-size:15px;line-height:1.7;margin-top:14px;margin-bottom:14px}
+  .cost-callout{margin-top:18px;padding:18px 22px;background:var(--loss-soft);border-left:3px solid var(--loss-red);border-radius:2px;line-height:1.65}
+  .cost-label{display:block;font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:var(--loss-red-bright);margin-bottom:8px;font-weight:600}
+  .cost-callout p{color:#d0a0a0;font-size:14px;margin:0;line-height:1.7}
+  .cost-callout strong{color:var(--loss-red-bright);font-weight:600}
+  .future-pace{margin-top:14px;padding-top:14px;border-top:1px solid rgba(191,64,64,0.18);font-size:13px;color:#e0b8b8;font-style:italic;line-height:1.65}
+  .future-pace strong{color:var(--loss-red-bright);font-weight:600;font-style:normal}
+  .bot-impact{margin-top:18px;padding-top:18px;border-top:1px solid var(--border);font-family:'Cormorant Garamond',serif;font-size:18px;color:var(--gold-bright);font-style:italic;line-height:1.5}
+
+  /* VSL SECTION -- POSTER ONLY on hub. No iframe. */
+  .vsl-wrap{margin-top:32px;padding:40px 32px;background:var(--bg-card);border:1px solid var(--border-strong);border-radius:3px;text-align:center}
+  .vsl-poster-link{display:block;text-decoration:none;background:linear-gradient(135deg,#1a1c1f 0%,#07080A 100%);border:1px solid var(--border-strong);border-radius:6px;padding:56px 40px;text-align:center;color:var(--gold);transition:all 0.3s ease}
+  .vsl-poster-link:hover{border-color:var(--gold-bright);transform:translateY(-2px)}
+  .vsl-poster-eyebrow{font-size:11px;letter-spacing:0.22em;text-transform:uppercase;margin-bottom:16px;opacity:0.75;color:var(--text-muted)}
+  .vsl-poster-headline{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:600;line-height:1.2;margin-bottom:12px;color:var(--text-primary)}
+  .vsl-poster-sub{font-size:13px;color:var(--text-secondary);margin-bottom:26px}
+  .vsl-poster-btn{display:inline-block;padding:14px 36px;background:var(--gold);color:#07080A;border-radius:2px;font-size:12px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase}
+  .vsl-poster-link:hover .vsl-poster-btn{background:var(--gold-bright)}
+  .vsl-caption{font-size:12px;color:var(--text-muted);font-style:italic;letter-spacing:0.04em;margin-top:14px}
+
+  /* DELIVERABLES */
+  .del-featured{margin-top:32px;padding:0;background:var(--bg-card);border:1px solid var(--border-strong);border-radius:3px;overflow:hidden;display:grid;grid-template-columns:1.1fr 1fr;gap:0;transition:all 0.3s ease;text-decoration:none}
+  @media(max-width:760px){.del-featured{grid-template-columns:1fr}}
+  .del-featured:hover{transform:translateY(-2px)}
+  .del-thumb{display:flex;align-items:center;justify-content:center;width:100%;min-height:220px;aspect-ratio:16/10;padding:32px;text-align:center;background:linear-gradient(135deg,#121416,#07080A);border-right:1px solid var(--border)}
+  @media(max-width:760px){.del-thumb{border-right:0;border-bottom:1px solid var(--border)}}
+  .del-thumb .dt-eyebrow{font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;font-weight:600}
+  .del-thumb .dt-headline{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--text-primary);line-height:1.2;margin-bottom:10px}
+  .del-thumb .dt-sub{font-size:11px;letter-spacing:0.08em;color:var(--text-muted);font-style:italic}
+  .del-info{padding:32px 28px;display:flex;flex-direction:column;justify-content:center}
+  .del-info .tag{display:inline-block;padding:4px 12px;background:var(--gold);color:#000;border-radius:2px;font-size:10px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;margin-bottom:14px;align-self:flex-start}
+  .del-info h3{font-size:22px;margin-bottom:12px;color:var(--text-primary);font-weight:500}
+  .del-info p{color:var(--text-secondary);font-size:14px;line-height:1.7;margin-bottom:18px}
+  .del-info .view-link{color:var(--gold);font-size:12px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;border-top:1px solid var(--border);padding-top:14px;margin-top:auto}
+  .del-featured:hover .view-link{color:var(--gold-bright)}
+
+  .del-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+  @media(max-width:900px){.del-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:580px){.del-grid{grid-template-columns:1fr}}
+  .del-card{padding:26px 22px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px;backdrop-filter:blur(8px);transition:all 0.3s ease;display:flex;flex-direction:column}
+  .del-card:hover{border-color:var(--border-strong);transform:translateY(-2px)}
+  .del-card .tag{display:inline-block;padding:3px 10px;background:var(--accent-soft);border:1px solid var(--border);border-radius:2px;font-size:10px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;align-self:flex-start}
+  .del-card h3{font-size:18px;margin-bottom:10px;color:var(--text-primary);font-weight:500}
+  .del-card p{color:var(--text-muted);font-size:13px;line-height:1.55;flex-grow:1}
+
+  /* FOUNDER CARD (Dmitry) */
+  .founder-section-label{font-size:11px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+  .prospect-card{display:grid;grid-template-columns:auto 1fr;gap:32px;align-items:start;padding:36px 32px;background:var(--bg-card);border:1px solid var(--border-strong);border-radius:3px;margin-top:24px}
+  @media(max-width:680px){.prospect-card{grid-template-columns:1fr;gap:18px}}
+  .prospect-photo{width:84px;height:84px;border-radius:50%;background:linear-gradient(135deg,#1C1F24,#111316);border:2px solid rgba(192,57,43,0.45);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .prospect-photo .monogram{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:600;color:var(--red-bright);letter-spacing:0.04em}
+  /* SWAP-SLOT: Replace monogram span with IMG-TAG src=[dmitry-headshot-url] alt="Dmitry Lipinskiy"
+     Day-1 photo swap. 4-source hierarchy:
+     1. dmitrylipinskiy.com (multiple professional headshots confirmed live)
+     2. roofinginsights.com editorial photos
+     3. YouTube channel art / thumbnail
+     4. Facebook profile (96K, public)
+     Minimum 84x84px. Prefer portrait on dark or neutral BG. */
+  .prospect-body h3{font-size:22px;margin-bottom:6px;color:var(--text-primary)}
+  .prospect-body .prospect-title{font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--red-bright);margin-bottom:14px;font-weight:600}
+  .prospect-body p{font-size:15px;color:var(--text-secondary);line-height:1.7;margin-bottom:10px}
+  .prospect-body .cred-pill{display:inline-block;padding:5px 12px;background:rgba(192,57,43,0.10);border:1px solid rgba(192,57,43,0.30);border-radius:2px;font-size:11px;font-weight:600;color:rgba(220,100,88,0.90);letter-spacing:0.08em;margin-right:6px;margin-bottom:6px}
+
+  /* ANDREI SENDER CARD */
+  .sender-card{display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:start;padding:40px 36px;background:var(--bg-card);border:1px solid var(--border-strong);border-radius:3px;margin-top:32px}
+  @media(max-width:680px){.sender-card{grid-template-columns:1fr;gap:22px}}
+  .sender-photo{width:88px;height:88px;border-radius:50%;background:linear-gradient(135deg,#1C1F24,#111316);border:2px solid var(--border-strong);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .sender-photo .monogram{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:600;color:var(--gold);letter-spacing:0.04em}
+  /* SWAP-SLOT: Replace sender monogram span with IMG-TAG src=[andrei-headshot-url] alt="Andrei Givero"
+     Day-1. Portrait minimum 88x88. Source: Instagram @andre.g1 profile or case study reels. */
+  .sender-body h3{font-size:22px;margin-bottom:6px;color:var(--text-primary)}
+  .sender-body .sender-title{font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-bottom:16px;font-weight:600}
+  .sender-body p{font-size:15px;color:var(--text-secondary);line-height:1.7;margin-bottom:12px}
+  .sender-body .proof-stat{display:inline-block;padding:6px 14px;background:var(--accent-soft);border:1px solid var(--border);border-radius:2px;font-size:12px;font-weight:600;color:var(--gold);letter-spacing:0.08em;margin-right:8px;margin-bottom:8px}
+
+  /* OUTCOME GRID */
+  .outcome-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+  @media(max-width:760px){.outcome-grid{grid-template-columns:1fr}}
+  .outcome-card{padding:28px 24px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px}
+  .outcome-card .oc-num{font-family:'Cormorant Garamond',serif;font-size:34px;color:var(--gold);font-weight:600;line-height:1;margin-bottom:8px}
+  .outcome-card h4{font-size:16px;color:var(--text-primary);margin-bottom:10px;font-weight:500}
+  .outcome-card p{font-size:13px;color:var(--text-muted);line-height:1.6}
+
+  /* BOTTOM CTA */
+  .bottom-cta{padding:80px 0;text-align:center;border-top:1px solid var(--border)}
+  .bottom-cta h2{font-size:clamp(28px,3.5vw,44px);margin-bottom:16px}
+  .bottom-cta h2 em{color:var(--gold);font-style:italic}
+  .bottom-cta p{font-size:17px;color:var(--text-secondary);max-width:580px;margin:0 auto 36px;line-height:1.65}
+
+  /* FOOTER */
+  footer{padding:28px 0;border-top:1px solid rgba(212,168,75,0.10);text-align:center}
+  .footer-text{font-size:11px;color:var(--text-muted);letter-spacing:0.04em;line-height:1.7;max-width:720px;margin:0 auto}
+  .footer-text a{color:var(--gold)}
+
+  /* UTILS */
+  .centered{text-align:center;margin-left:auto;margin-right:auto}
+  .divider{height:1px;background:var(--border);margin:0}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <div class="logo">AG1 <span>Consulting</span></div>
+    <a href="https://calendly.com/ag-copy/call-with-andrei" class="nav-cta">Walk the Plan</a>
+  </div>
+</nav>
+
+<!-- PROSPECT BRAND CALLOUT BAR -->
+<div class="brand-bar">Roofing Insights &middot; @roofinginsight &middot; 147K YouTube &middot; Roofing School</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="eyebrow">Built for Dmitry Lipinskiy &middot; @roofinginsight &middot; Warm Reentry</div>
+    <h1>Three things I would build differently.<br><em>The routing gap is wide open.</em></h1>
+    <p class="hero-sub">147K YouTube subscribers. 96K on Facebook. 37K on Instagram. The Roofing School membership exists. The funnel that connects all of that audience to the School does not.</p>
+    <div class="hero-meta">
+      <span>May 2026</span>
+      <span>&middot;</span>
+      <span>AG1 Consulting Ltd</span>
+      <span>&middot;</span>
+      <span>Built in less than 7 days</span>
+    </div>
+    <a href="https://andrei170.github.io/dmitry-lipinskiy-landing/" class="cta-primary">View the Sample Roofing School Front-End Page</a>
+    <p class="hero-trust">No pitch on the call. We walk the plan, you decide.</p>
+
+    <!-- STATS BAR -->
+    <div class="stats-bar">
+      <div class="stats-inner">
+        <div class="stat-item">
+          <div class="stat-num">147K</div>
+          <div class="stat-label">YouTube subscribers</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">20+</div>
+          <div class="stat-label">Years in the roofing trade</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">3</div>
+          <div class="stat-label">Installs. All under two weeks from kickoff</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">$0</div>
+          <div class="stat-label">Currently captured from the YouTube-to-School routing gap</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OVERVIEW -->
+<section>
+  <div class="container-narrow">
+    <div class="section-eyebrow">The read</div>
+    <h2 class="section-title">The audience is there.<br><em>The front door to Roofing School is not.</em></h2>
+    <div class="overview-prose">
+      <p>You have been in the roofing trade for 20+ years. You built Roofing Insights because you were tired of watching good contractors get burned by the business side of the trade. 147K YouTube subscribers. 96K on Facebook. 37K on Instagram. The Roofing Insights Podcast running on Apple. A $497/month Roofing School membership. Directorii, the contractor directory with the $30K homeowner guarantee. A full stack: accounting, marketing, production, admin, profitability.</p>
+      <p>That is a serious body of work. The issue is not the content. The issue is the routing layer between the content and the School.</p>
+      <p><strong>The Roof Cost Calculator on roofinginsights.com has no email gate. The homepage captures email into a generic weekly newsletter with no segmentation. There is no quiz, no scorecard, and no routing mechanic directing the 147K YouTube audience toward the Roofing School tier that solves their specific problem.</strong> The subscriber who is stuck on job costing and the subscriber who is stuck on hiring land in the same inbox sequence with no distinction between them.</p>
+      <p>The Roofing School page returned a 404 at time of research. No VSL. No sales copy. No testimonial proof layer visible from site navigation. A $497/month product without a conversion asset is closed by direct referral only. That hard-caps the subscriber ceiling. <em>Three installs fix all of it. All three in under two weeks from kickoff.</em></p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- BOTTLENECK CARDS -->
+<section>
+  <div class="container">
+    <div class="section-eyebrow">Five bottlenecks ranked by revenue impact</div>
+    <h2 class="section-title">The gap between <em>147K subscribers</em><br>and Roofing School revenue is solvable.</h2>
+    <p class="section-sub">None of these require net-new content. The work is architecture, not creation from scratch. Dmitry is already on camera. The audience already exists. The bottlenecks are structural.</p>
+
+    <div class="bot-grid">
+
+      <!-- BOTTLENECK 1 -->
+      <div class="bot-card">
+        <div class="impact-tag">Highest revenue lever</div>
+        <div>
+          <span class="bot-num">01</span>
+          <h3>147K YouTube subscribers with no email capture or funnel routing to Roofing School</h3>
+        </div>
+        <p>The Roof Cost Calculator on roofinginsights.com has no email gate. The YouTube channel sends warm contractor traffic to the website with no quiz, scorecard, or routing mechanic to segment viewers by their business problem: accounting, marketing, production, or hiring. The only email capture on the homepage is a generic weekly newsletter subscription with no segmentation by company size, revenue band, or primary bottleneck.</p>
+        <p><strong>The fix:</strong> A segmented lead-magnet quiz, five questions, titled "What is the single biggest bottleneck in your roofing company right now?" Routed by answer: accounting track, marketing track, production track, hiring track. Each answer route delivers a relevant resource and pre-sells the Roofing School tier that solves it. Drops into YouTube end-cards, podcast show notes, and the IG bio link.</p>
+        <div class="cost-callout">
+          <span class="cost-label">Cost of waiting</span>
+          <p>147K YouTube subscribers at 2% monthly viewer-to-email conversion with no gate is roughly <strong>2,940 addressable subscribers per month left uncaptured.</strong> At Roofing School's $497/month, even a 3% email-to-trial conversion rate from that flow would generate $43K+ in monthly recurring subscription starts annually.</p>
+          <div class="future-pace"><strong>Six months from now:</strong> Another 17,640 addressable subscribers who passed through the funnel with no routing mechanic. The Roofing School subscriber count stays capped to direct referral and superfan word of mouth.</div>
+        </div>
+        <div class="bot-impact">"5 questions. 90 seconds. One bottleneck, one track, one School tier."</div>
+      </div>
+
+      <!-- BOTTLENECK 2 -->
+      <div class="bot-card">
+        <div class="impact-tag">Bridge product gap</div>
+        <div>
+          <span class="bot-num">02</span>
+          <h3>No mid-tier product between free content and the $497/month Roofing School membership</h3>
+        </div>
+        <p>The observable offer stack jumps from free content (YouTube, podcast, Facebook, IG) directly to a $497/month membership. There is no $97-$197 one-time product, no 14-day trial, no 90-day intensive workshop-to-membership bridge. The psychological distance from "free YouTube viewer" to "$497/month subscriber" is the widest gap in the funnel.</p>
+        <p><strong>The fix:</strong> One self-contained entry product at $97-$197. The QuickBooks for Dummies course already exists informally. A productised version, titled "Roofing Company Profitability Roadmap," covers job costing, gross margin targets, and QuickBooks basics in a self-paced format. Buyers who have handed over a dollar before committing to recurring convert at 3-5x the rate of buyers who have not.</p>
+        <div class="cost-callout">
+          <span class="cost-label">Cost of waiting</span>
+          <p>Industry average free-to-paid membership conversion without a bridge product runs 0.3-0.8%. With a $97-$197 entry product, conversion rates on the warm audience typically run <strong>3-6x higher</strong> because the buyer has already handed over a dollar before committing to $497/month recurring.</p>
+          <div class="future-pace"><strong>Six months from now:</strong> Another six months of warm YouTube subscribers exiting the funnel with no purchase. The $497/month jump stays the barrier it is today.</div>
+        </div>
+        <div class="bot-impact">"The bridge product is the first dollar. The first dollar is the hardest one."</div>
+      </div>
+
+      <!-- BOTTLENECK 3 -->
+      <div class="bot-card">
+        <div class="impact-tag">Fractured front door</div>
+        <div>
+          <span class="bot-num">03</span>
+          <h3>Directorii, Roofing School, workshops, and 1-on-1 consulting have no unified front door</h3>
+        </div>
+        <p>A roofing contractor arriving at dmitrylipinskiy.com or roofinginsights.com today sees: a YouTube channel, a roof cost calculator, a Roofing School button, a Directorii demo CTA, workshop CTAs, two call-booking buttons (30 min and 60 min), and a QuickBooks course mention. There is no single page that explains what order to use these in or who each product is for.</p>
+        <p><strong>The fix:</strong> A single "Start Here" routing quiz or landing page that identifies buyer type (new company owner, established $1M+ operator, sales rep building a business) and routes each to the right product or School tier. Five questions, 90 seconds, same mechanics as Bottleneck 1 fix. One build serves both.</p>
+        <div class="cost-callout">
+          <span class="cost-label">Cost of waiting</span>
+          <p>When a buyer does not know which door to open, <strong>they open none.</strong> The fractured front-door experience is the primary reason a 147K YouTube audience produces Roofing School revenue that does not match its size. Confused buyers bookmark and forget.</p>
+          <div class="future-pace"><strong>Six months from now:</strong> The same fractured experience is still the first thing a warm subscriber sees when they move from YouTube to the main site.</div>
+        </div>
+        <div class="bot-impact">"One routing quiz. Four tracks. Every buyer knows their door."</div>
+      </div>
+
+      <!-- BOTTLENECK 4 -->
+      <div class="bot-card">
+        <div class="impact-tag">Warmest traffic untapped</div>
+        <div>
+          <span class="bot-num">04</span>
+          <h3>The Roofing Insights Podcast produces no observable end-card upsell or lead-magnet capture</h3>
+        </div>
+        <p>The Roofing Insights Podcast on Apple drives recurring listener engagement from roofing contractors who have already bought into Dmitry's framework. Podcast audiences convert at 3-5x the rate of cold social traffic because they have invested listen time. There is no observable end-card CTA, show-notes lead magnet, or SMS keyword mechanic driving podcast listeners into an email sequence or toward Roofing School.</p>
+        <p><strong>The fix:</strong> A single podcast-specific lead magnet, a 10-point roofing company profitability checklist or the bottleneck quiz from Bottleneck 1, with a short-code SMS trigger ("Text ROOFING to [number]") at the end of each episode. Integrates into the same email routing system as the YouTube quiz. One build, two channels.</p>
+        <div class="cost-callout">
+          <span class="cost-label">Cost of waiting</span>
+          <p>A single 30-second end-card with a text trigger or show-notes link would capture <strong>10-20% of active listeners per episode</strong> into an email sequence that pre-sells Roofing School. Podcast listeners are the warmest organic traffic in the funnel. Right now they exit the episode with no next step.</p>
+          <div class="future-pace"><strong>Six months from now:</strong> Another six months of podcast episodes published with no end-card mechanic. The warmest audience in the funnel continues to exit with no routing.</div>
+        </div>
+        <div class="bot-impact">"30 seconds at the end of every episode. The warmest traffic in the funnel."</div>
+      </div>
+
+      <!-- BOTTLENECK 5 -->
+      <div class="bot-card">
+        <div class="impact-tag">Membership conversion ceiling</div>
+        <div>
+          <span class="bot-num">05</span>
+          <h3>No VSL or conversion asset on the Roofing School entry -- pricing page 404d at time of research</h3>
+        </div>
+        <p>The Roofing School page at roofinginsights.com/roofing-school/ returned a 404 at time of research. Even if the page exists behind a different URL, there is no observable VSL, long-form sales copy, or video-to-application sequence visible from main site navigation. A $497/month product without a persuasion layer is closed by direct referral only. The page, if it exists today, handles none of the four objections a warm YouTube subscriber brings to a $497/month decision.</p>
+        <p><strong>The fix:</strong> A 3-5 minute Roofing School VSL filmed by Dmitry on camera. He is already comfortable on camera across YouTube and all owned platforms. Production lift is low. The VSL handles: why this over free YouTube content, what exactly members get, who else is inside, and whether it is right for their company size. A VSL plus a proper sales page vs. a button-only CTA typically produces a 2-4x lift on $497/month membership conversion from a warm audience.</p>
+        <div class="cost-callout">
+          <span class="cost-label">Cost of waiting</span>
+          <p>A $497/month product with no conversion asset is closed by direct referral only. That hard-caps the Roofing School subscriber ceiling to the size of Dmitry's personal referral network and existing superfans. <strong>The 147K subscriber audience that watches for free and never joins has no persuasion layer waiting for them.</strong></p>
+          <div class="future-pace"><strong>Six months from now:</strong> The same warm YouTube audience is still landing on a 404 or a button-only page with no video, no proof, no objection handling. The membership ceiling does not move.</div>
+        </div>
+        <div class="bot-impact">"3-5 minutes on camera. Four objections answered. The funnel opens."</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- STACKED OUTCOME -->
+<section>
+  <div class="container">
+    <div class="section-eyebrow">Stacked Year-1 floor estimate</div>
+    <h2 class="section-title centered" style="max-width:720px;margin-left:auto;margin-right:auto">Three installs. <em>All within two weeks.</em><br>The audience is already there.</h2>
+    <p class="section-sub centered" style="max-width:620px;margin-left:auto;margin-right:auto">The YouTube channel stays as the audience anchor. The podcast stays as the warm traffic engine. Roofing School stays as the membership product. The installs connect them. No net-new content required from Dmitry.</p>
+    <div class="outcome-grid">
+      <div class="outcome-card">
+        <div class="oc-num">Install 1</div>
+        <h4>Segmented bottleneck quiz + email routing</h4>
+        <p>Drops into YouTube end-cards, podcast show notes, and the IG bio link. Captures the 147K subscriber base into four segmented tracks, each pre-selling the Roofing School tier that solves their specific bottleneck.</p>
+      </div>
+      <div class="outcome-card">
+        <div class="oc-num">Install 2</div>
+        <h4>$97-$197 entry product bridge</h4>
+        <p>A productised "Roofing Company Profitability Roadmap" at $97-$197. Closes the psychological gap from free viewer to $497/month subscriber. Buyers who purchase a bridge product convert to recurring at 3-5x the rate of buyers who do not.</p>
+      </div>
+      <div class="outcome-card">
+        <div class="oc-num">Install 3</div>
+        <h4>Roofing School VSL + sales page</h4>
+        <p>A 3-5 minute on-camera VSL. Four objections handled. The 404 or button-only entry replaced with a full conversion asset. Dmitry is already on camera across 147K YouTube subscribers. Production lift is low.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- VSL SECTION - POSTER ONLY, no iframe -->
+<section>
+  <div class="container-narrow">
+    <div class="section-eyebrow">The landing page sample</div>
+    <h2 class="section-title">The Roofing School front-end<br><em>built and ready to walk.</em></h2>
+    <p class="section-sub">The sample landing page ships with this hub. It includes the Roofing School VSL section, four-pillar module structure, avatar routing, testimonial SWAP-SLOTs, and the full Dmitry brand palette (red + black + white). Walk it on the call.</p>
+    <div class="vsl-wrap">
+      <a href="https://andrei170.github.io/dmitry-lipinskiy-landing/" class="vsl-poster-link">
+        <div class="vsl-poster-eyebrow">Sample Roofing School Front-End Page</div>
+        <div class="vsl-poster-headline">Roofing School &middot; Teaching Contractors How to Run a Profitable Roofing Business</div>
+        <div class="vsl-poster-sub">Dmitry Lipinskiy &middot; 20+ years in the trade &middot; 147K YouTube &middot; Click to view the sample landing page</div>
+        <div class="vsl-poster-btn">View the Sample Landing Page &rarr;</div>
+      </a>
+      <p class="vsl-caption">VSL iframe lives on the landing page, not here. Hub keeps the call-to-watch only.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- DELIVERABLES -->
+<section>
+  <div class="container">
+    <div class="section-eyebrow">Already built</div>
+    <h2 class="section-title">The full plan ships with the hub.<br><em>Seven deliverables. Zero speculation.</em></h2>
+    <p class="section-sub">Every file in the package is grounded in observable public fact: roofinginsights.com, dmitrylipinskiy.com, the YouTube channel (147K), the podcast feed on Apple, @roofinginsight on Instagram (37K), the Facebook page (96K), and the Directorii product surface.</p>
+
+    <!-- FEATURED: LANDING PAGE -->
+    <a href="https://andrei170.github.io/dmitry-lipinskiy-landing/" class="del-featured">
+      <div class="del-thumb">
+        <div>
+          <div class="dt-eyebrow">Sample Roofing School page</div>
+          <div class="dt-headline">Roofing School by Dmitry Lipinskiy</div>
+          <div class="dt-sub">Accounting &middot; Marketing &middot; Production &middot; Admin &middot; Profitability</div>
+        </div>
+      </div>
+      <div class="del-info">
+        <span class="tag">Live Sample</span>
+        <h3>Roofing School Front-End Landing Page</h3>
+        <p>The productised Roofing School surface. Dmitry's palette (red + black + white), four-pillar module structure, avatar routing across three contractor buyer types, VSL section with YouTube iframe, testimonial SWAP-SLOTs, FAQ, and application CTA. Build-ready on Day 1.</p>
+        <span class="view-link">View the Sample Roofing School Page &rarr;</span>
+      </div>
+    </a>
+
+    <!-- SUPPORTING DELIVERABLES -->
+    <div class="del-grid" style="margin-top:18px">
+      <div class="del-card">
+        <span class="tag">Research</span>
+        <h3>Full Funnel Audit</h3>
+        <p>Verified scrape of roofinginsights.com, dmitrylipinskiy.com, @roofinginsight IG, YouTube channel (147K), Facebook (96K), Apple Podcast feed, and the Directorii product surface. Offer stack, funnel architecture, and observable gaps mapped.</p>
+      </div>
+      <div class="del-card">
+        <span class="tag">Copy</span>
+        <h3>5-Bottleneck Analysis + Revenue Math</h3>
+        <p>Five bottlenecks ranked by revenue impact. Conversion rate math per layer. YouTube-to-email routing gap quantified. Bridge product economics. VSL lift estimate on $497/month membership. All grounded in observable data.</p>
+      </div>
+      <div class="del-card">
+        <span class="tag">Copy</span>
+        <h3>VSL Outline + Poster Copy</h3>
+        <p>Full 3-5 minute Roofing School VSL seven-beat structure for Dmitry to film on camera. Four objections handled. Poster copy in three variants. YouTube end-card and podcast end-card copy written and ready.</p>
+      </div>
+      <div class="del-card">
+        <span class="tag">Copy</span>
+        <h3>Copy Strategy + Voice</h3>
+        <p>Industry-advocate and operator-educator register. Full vocabulary rules (full-stack business language: job costing, gross margin, overhead, crew, QuickBooks, production schedule). Three avatar profiles. Headline bank. What changes vs. the D2D/sales-tactics register.</p>
+      </div>
+      <div class="del-card">
+        <span class="tag">Outreach</span>
+        <h3>Outreach Copy Stack</h3>
+        <p>IG DM (warm reentry, 47 words, @roofinginsight). Email fallback (dmitry@roofinginsights.com, verified). LinkedIn DM alt-channel. Day-5 bump. Day-8 channel switch. Day-14 close-loop. Day-30 reactivation.</p>
+      </div>
+      <div class="del-card">
+        <span class="tag">Page</span>
+        <h3>Hub + Landing Page</h3>
+        <p>This hub in AG1 brand (black + gold). Sample Roofing School landing page in Dmitry's palette (red + black + white). Both deployed to GitHub Pages. Walk on the call, live in browser.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- DMITRY PROSPECT PROFILE -->
+<section>
+  <div class="container-narrow">
+    <div class="founder-section-label">Who this was built for</div>
+    <h2 class="section-title">Dmitry Lipinskiy,<br><em>Roofing Insights.</em></h2>
+    <div class="prospect-card">
+      <div class="prospect-photo">
+        <span class="monogram">DL</span>
+        <!-- SWAP-SLOT: Replace monogram span with IMG-TAG src=[dmitry-headshot-url] alt="Dmitry Lipinskiy"
+             4-source photo hierarchy:
+             1. dmitrylipinskiy.com - multiple professional headshots confirmed live
+             2. roofinginsights.com editorial photos
+             3. YouTube channel art or thumbnail crop
+             4. Facebook profile @roofinginsights (96K, public)
+             Minimum 84x84px. Portrait on dark or neutral background preferred. -->
+      </div>
+      <div class="prospect-body">
+        <h3>Dmitry Lipinskiy</h3>
+        <p class="prospect-title">Founder, Roofing Insights &middot; Roofing School &middot; Directorii &middot; 20+ years in the trade</p>
+        <p>"The Voice for the Roofing Community." Full-stack roofing business educator: accounting, marketing, production, admin, and profitability. 147K YouTube subscribers. 96K on Facebook. 37K on Instagram. Roofing Insights Podcast on Apple. The $30K homeowner guarantee SaaS through Directorii.</p>
+        <p>This package was built to show what a proper front-end for Roofing School looks like, and where the three structural gaps are between the current audience and the current membership revenue.</p>
+        <div>
+          <span class="cred-pill">147K YouTube</span>
+          <span class="cred-pill">96K Facebook</span>
+          <span class="cred-pill">37K Instagram</span>
+          <span class="cred-pill">20+ Years in the Trade</span>
+          <span class="cred-pill">Directorii $30K Guarantee</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ANDREI SENDER CARD -->
+<section>
+  <div class="container-narrow">
+    <div class="section-eyebrow">Who built this</div>
+    <h2 class="section-title">AG1 Consulting Ltd</h2>
+    <div class="sender-card">
+      <div class="sender-photo">
+        <span class="monogram">AG</span>
+        <!-- SWAP-SLOT: Replace monogram span with IMG-TAG src=[andrei-headshot-url] alt="Andrei Givero"
+             Day-1. Portrait minimum 88x88. Source: Instagram @andre.g1 profile or case study reels. -->
+      </div>
+      <div class="sender-body">
+        <h3>Andrei Givero</h3>
+        <p class="sender-title">Founder, AG1 Consulting Ltd &middot; info@andreicopy.net</p>
+        <p>Full-stack marketing agency. Funnels, ads, copy, VSLs, email, tech, and sales infrastructure. AI-powered. One point of contact. Revenue share alignment means we only win when you win.</p>
+        <p>Our best client went from $0 to $172K per month in our first month working together. Setup is required. Revenue share is the structure. All three installs are in under two weeks from kickoff.</p>
+        <div>
+          <span class="proof-stat">$0 to $172K/mo &middot; Install</span>
+          <span class="proof-stat">Full install under 2 weeks</span>
+          <span class="proof-stat">Rev share aligned</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- BOTTOM CTA -->
+<section class="bottom-cta">
+  <div class="container-narrow">
+    <h2>The routing gap between <em>147K subscribers</em><br>and Roofing School revenue is solvable.</h2>
+    <p>Walk the three installs on a call. No pitch. You walk the plan, you decide whether the timing is right. All three in under two weeks from kickoff.</p>
+    <a href="https://calendly.com/ag-copy/call-with-andrei" class="cta-primary">Walk the Plan with Andrei</a>
+    <p class="hero-trust" style="margin-top:16px">Or reply directly to the DM. Whichever is faster.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <p class="footer-text">
+      AG1 Consulting Ltd &middot; <a href="mailto:info@andreicopy.net">info@andreicopy.net</a> &middot; Built for Dmitry Lipinskiy (@roofinginsight) &middot; May 2026<br>
+      Outcomes depend on individual contractor business stage, market, and execution. Roofing business results are not typical. AG1 Consulting Ltd builds the marketing funnel only; roofing business education delivered exclusively by Roofing Insights / Roofing School.
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
